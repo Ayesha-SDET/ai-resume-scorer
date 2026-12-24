@@ -24,7 +24,7 @@ resumes/  ->  extract text  ->  prompt + Gemini  ->  JSON  ->  pydantic validati
 ## Tech stack
 
 - Python 3 (Google Colab)  
-- [Google Gen AI SDK](https://github.com/googleapis/python-genai) (`google-genai`) with a Gemini model  
+- [Google Gen AI SDK](https://github.com/googleapis/python-genai) (`gemini-3.5-flash-lite`) a Gemini model  
 - [Pydantic v2](https://docs.pydantic.dev/) for schema validation  
 - `pypdf` for PDF text extraction  
 - Pandas, Matplotlib and Seaborn for storage and visualisation
