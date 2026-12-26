@@ -2,8 +2,6 @@
 
 A small Python pipeline that reads resumes from a folder, scores each one against a job description using an LLM, validates the structured JSON response, and logs the results to a CSV with charts and a ranked leaderboard. It also includes an interactive web interface built with Gradio.
 
-**Live demo:** [add your demo link here]
-
 Built in Google Colab as a hands-on project covering file handling, API calls, prompting for structured output, JSON parsing and validation, and data storage.
 
 > **Disclaimer:** This is a learning project. AI scoring can be inconsistent and biased, so it should not be used to make real hiring decisions.
@@ -46,13 +44,6 @@ pip install google-genai pypdf pydantic pandas matplotlib seaborn gradio
 Get a key from [Google AI Studio](https://aistudio.google.com/).
 
 - **In Colab (recommended):** open the key icon in the left sidebar, add a secret named `GOOGLE_API_KEY`, and enable notebook access.
-- **Locally:** set it as an environment variable:
-
-```sh
-export GOOGLE_API_KEY="your-api-key"
-```
-
-Never paste your key into the notebook or commit it to the repository.
 
 ### 3. Add resumes
 
@@ -74,7 +65,7 @@ Edit the job description in the notebook, then run all cells. The notebook proce
 
 The project includes an interactive web interface built with Gradio. Upload a resume, edit the job description, and get validated feedback from Gemini on screen.
 
-**Live demo:** [add your demo link here]
+**Live demo:** https://e542a7037ea2017c90.gradio.live/
 
 ### Run it yourself
 
